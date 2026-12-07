@@ -1,0 +1,22 @@
+{
+  "locale": "en-US",
+  "host": "127.0.0.1",
+  "port": 28790,
+  "secretPath": "/mcp-replace-with-random-hex",
+  "bearerToken": "replace-with-64-hex-token",
+  "uiToken": "replace-with-32-hex-ui-token",
+  "requireBearerHeader": false,
+  "enableLocalSse": true,
+  "allowAllPaths": false,
+  "allowSensitiveFiles": false,
+  "allowRestShell": true,
+  "allowedRoots": [
+    "D:/Projects"
+  ],
+  "defaultWorkspaceDir": "D:/Projects",
+  "defaultCwd": "D:/Projects",
+  "tunnelMode": "cloudflare",
+  "publicDomain": "",
+  "mcpServers": {},
+  "maxOutputChars": 32000
+}

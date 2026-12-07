@@ -1,0 +1,47 @@
+{
+  "name": "gemini-hyperhub",
+  "version": "4.0.0",
+  "license": "MIT",
+  "homepage": "https://github.com/ccy1111-bit/gemini-hyperhub#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ccy1111-bit/gemini-hyperhub.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ccy1111-bit/gemini-hyperhub/issues"
+  },
+  "description": "High-performance local MCP + OAuth 2.1 + Async REST Gateway & Desktop Computer-Use Hub for Gemini",
+  "keywords": [
+    "mcp",
+    "gemini",
+    "model-context-protocol",
+    "cloudflare-workers",
+    "durable-objects",
+    "oauth2",
+    "computer-use",
+    "autohotkey"
+  ],
+  "type": "module",
+  "bin": {
+    "gemini-hyperhub": "./bin/hyperhub.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/hyperhub.mjs",
+    "daemon": "node ./bin/hyperhub.mjs --daemon",
+    "stdio": "node ./bin/hyperhub.mjs --stdio",
+    "setup:relay": "node ./scripts/setup-worker-relay.mjs",
+    "test": "node --experimental-vm-modules --no-warnings --test ./test/hyperhub.test.mjs",
+    "bench": "node --experimental-vm-modules --no-warnings ./bench/benchmark.mjs"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "chrome-devtools-mcp": "^0.17.0",
+    "zod": "^3.24.2"
+  },
+  "optionalDependencies": {
+    "@vscode/ripgrep": "^1.15.9"
+  }
+}

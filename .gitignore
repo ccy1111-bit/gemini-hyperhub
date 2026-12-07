@@ -1,0 +1,21 @@
+# Dependencies & bundled binaries (distributed separately in Releases)
+node_modules/
+vendor/
+
+# Local runtime state & secrets (never commit)
+.gemini-hyperhub/
+config.json
+*oauth*.json
+*.log
+*.log.*
+*.bak
+.wrangler/
+.dev.vars
+tmp_captures/
+current-public-url.txt
+
+# Build artifacts & OS files
+dist/
+*.zip
+.DS_Store
+Thumbs.db
