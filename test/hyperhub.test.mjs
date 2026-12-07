@@ -16,7 +16,7 @@ import { AuthAndOAuthGuard, constantTimeEqual, PathSandbox, redactSecrets } from
 import { createHubRuntime, startHttpAndSseServer } from "../src/server.mjs";
 import { TaskManager } from "../src/tasks.mjs";
 
-const TMP_ROOT = fs.mkdtempSync(path.join(os.tmpdir(), "hyperhub_v3_test_"));
+const TMP_ROOT = (fs.realpathSync.native || fs.realpathSync)(fs.mkdtempSync(path.join(os.tmpdir(), "hyperhub_v3_test_")));
 const WORKSPACE = path.join(TMP_ROOT, "workspace");
 const OUTSIDE = path.join(TMP_ROOT, "outside_secret");
 const DATA_DIR = path.join(TMP_ROOT, "control_plane");
