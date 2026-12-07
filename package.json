@@ -38,7 +38,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.27.1",
-    "chrome-devtools-mcp": "^0.17.0",
+    "chrome-devtools-mcp": "^1.15.0",
     "zod": "^3.24.2"
   },
   "optionalDependencies": {
